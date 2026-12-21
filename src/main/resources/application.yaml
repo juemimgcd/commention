@@ -1,0 +1,63 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: hmdp
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:${HMDP_DB_PORT:3306}/${HMDP_DB_NAME:hmdp}?allowPublicKeyRetrieval=true&useSSL=false&connectionTimeZone=%2B08:00
+    hikari:
+      connection-init-sql: "SET time_zone = '+08:00'"
+    username: ${HMDP_DB_USER:root}
+    password: ${HMDP_DB_PASSWORD}
+  data:
+    redis:
+      host: 127.0.0.1
+      port: ${HMDP_REDIS_PORT:6379}
+      database: 13
+      password: ${HMDP_REDIS_PASSWORD:}
+      lettuce:
+        pool:
+          max-active: 10
+          max-idle: 10
+          min-idle: 1
+          time-between-eviction-runs: 10s
+  rabbitmq:
+    host: 127.0.0.1
+    port: ${HMDP_MQ_PORT:5672}
+    username: ${HMDP_MQ_USER}
+    password: ${HMDP_MQ_PASSWORD}
+    publisher-confirm-type: correlated
+    publisher-returns: true
+    template:
+      mandatory: true
+    listener:
+      simple:
+        acknowledge-mode: manual
+        prefetch: 8
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 3MB
+  jackson:
+    deserialization:
+      accept-float-as-int: false
+    default-property-inclusion: non_null # 序列化时省略值为 null 的字段
+mybatis-plus:
+  type-aliases-package: com.hmdp.entity # 别名扫描包
+logging:
+  level:
+    com.hmdp: info
+hmdp:
+  upload-dir: ${HMDP_UPLOAD_DIR:./uploads}
+  voucher:
+    admin-user-ids: ${HMDP_VOUCHER_ADMIN_IDS:}
+  seckill:
+    init-delay-ms: 2000
+    max-pending: 100000
+    status-db-after-seconds: 5
+    publish-delay-ms: 200
+    lease-seconds: 60
+    retry-seconds: 5
+    confirm-seconds: 3
+    recovery-delay-ms: 5000

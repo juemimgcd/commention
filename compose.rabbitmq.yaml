@@ -1,0 +1,14 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4.4.0-management-alpine
+    hostname: hmdp-rabbitmq
+    ports:
+      - "127.0.0.1:${HMDP_MQ_PORT:-5672}:5672"
+      - "127.0.0.1:15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: ${HMDP_MQ_USER:?set HMDP_MQ_USER}
+      RABBITMQ_DEFAULT_PASS: ${HMDP_MQ_PASSWORD:?set HMDP_MQ_PASSWORD}
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+volumes:
+  rabbitmq-data:
