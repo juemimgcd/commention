@@ -1,6 +1,6 @@
-# Commention
+# Commention · 黑马点评前后端实战项目
 
-Commention 是一个用 Spring Boot 和 Vue 3 构建的探店社区。在「发现」页浏览图文笔记，点开感兴趣的照片就能读到作者的体验，再从笔记进入店铺查看地址、营业时间和人均消费。
+Commention 是黑马点评（HMDP）的个人练习版本，包含 Spring Boot 后端和 Vue 3 前端。你可以浏览探店笔记、查找附近店铺，也可以通过[代码导览](#代码导览)了解 Redis 如何推送关注动态，以及 Redis Lua 和 RabbitMQ 如何配合实现优惠券秒杀。
 
 [本地启动](frontend/README.md#启动) · [桌面端笔记详情](frontend/README.md) · [示例数据](frontend/README.md#探店示例数据)
 
