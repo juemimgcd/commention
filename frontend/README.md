@@ -1,6 +1,10 @@
 # Commention 前端
 
-Vue 3、TypeScript、Vue Router 和 Vite。使用 Node.js 22.12+，在项目根目录的 `frontend/` 下运行。
+前端使用 Vue 3、TypeScript、Vue Router 和 Vite，需要 Node.js 22.12+。[项目首页](../README.md)展示了发现页和手机端浏览流程。
+
+桌面端点击笔记后，左侧可翻看照片，右侧可阅读正文、进入关联店铺或参与评论。
+
+![桌面端笔记详情，左侧展示蛋挞和冻奶茶，右侧展示探店体验和茶餐厅入口](../docs/screenshots/note.jpg)
 
 ## 启动
 
