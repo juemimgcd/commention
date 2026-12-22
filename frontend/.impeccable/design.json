@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T00:48:51.194Z",
+  "title": "Design System: Commention",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "炭黑",
+        "canonical": "#222222",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "中灰",
+        "canonical": "#696969",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "白",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "纸灰",
+        "canonical": "#f5f5f5",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "分隔线",
+        "canonical": "#eeeeee",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "logo": {
+        "role": "primary",
+        "displayName": "气泡玫红",
+        "canonical": "#ff3154",
+        "tonalRamp": [
+          "oklch(15% 0.0500 15)",
+          "oklch(26% 0.1000 15)",
+          "oklch(38% 0.1500 15)",
+          "oklch(49% 0.1900 15)",
+          "oklch(61% 0.2200 15)",
+          "oklch(72% 0.1700 15)",
+          "oklch(84% 0.0850 15)",
+          "oklch(95% 0.0220 15)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "玫红",
+        "canonical": "#ff3154",
+        "tonalRamp": [
+          "oklch(15% 0.0500 15)",
+          "oklch(26% 0.1000 15)",
+          "oklch(38% 0.1500 15)",
+          "oklch(49% 0.1900 15)",
+          "oklch(61% 0.2200 15)",
+          "oklch(72% 0.1700 15)",
+          "oklch(84% 0.0850 15)",
+          "oklch(95% 0.0220 15)"
+        ]
+      },
+      "action": {
+        "role": "primary",
+        "displayName": "深玫红",
+        "canonical": "#dc1741",
+        "tonalRamp": [
+          "oklch(15% 0.0500 15)",
+          "oklch(26% 0.1000 15)",
+          "oklch(38% 0.1500 15)",
+          "oklch(49% 0.1900 15)",
+          "oklch(61% 0.2200 15)",
+          "oklch(72% 0.1700 15)",
+          "oklch(84% 0.0850 15)",
+          "oklch(95% 0.0220 15)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "正文",
+        "purpose": "页面基本文字"
+      },
+      "title": {
+        "displayName": "标题",
+        "purpose": "笔记标题和店铺名"
+      },
+      "byline": {
+        "displayName": "署名",
+        "purpose": "作者和互动数"
+      },
+      "heading": {
+        "displayName": "主标题",
+        "purpose": "主标题"
+      },
+      "section": {
+        "displayName": "分区标题",
+        "purpose": "分区标题"
+      },
+      "navigation": {
+        "displayName": "主导航",
+        "purpose": "主导航"
+      }
+    },
+    "shadows": [
+      {
+        "name": "search-focus",
+        "value": "0 0 0 2px #ff3154",
+        "purpose": "搜索框焦点"
+      }
+    ],
+    "motion": [
+      {
+        "name": "cover",
+        "value": "transform .35s ease-out",
+        "purpose": "悬停放大封面，减少动态效果时无过渡"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "max-1260",
+        "value": "1260px"
+      },
+      {
+        "name": "max-1120",
+        "value": "1120px"
+      },
+      {
+        "name": "max-960",
+        "value": "960px"
+      },
+      {
+        "name": "max-740",
+        "value": "740px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "主按钮",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "发布入口",
+      "html": "<button class=\"ds-ui ds-button\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14M12 5v14\"/></svg>写笔记</button>",
+      "css": ".ds-ui{font-family:\"PingFang SC\",\"Microsoft YaHei\",system-ui,sans-serif;color:#222222;line-height:1.55}.ds-ui:focus-visible,.ds-ui :focus-visible{outline:3px solid #c51436;outline-offset:3px}.ds-button{display:inline-flex;align-items:center;gap:8px;min-height:41px;padding:9px 20px;border:0;border-radius:30px;font-weight:600;font-size:.94rem;cursor:pointer}.ds-button:disabled{opacity:.56;cursor:default}.ds-button{background:#dc1741;color:white}.ds-button:enabled:is(:hover,:active){background:#c51439}"
+    },
+    {
+      "name": "次按钮",
+      "kind": "button",
+      "refersTo": "button-soft",
+      "description": "重试操作",
+      "html": "<button class=\"ds-ui ds-button\">重试</button>",
+      "css": ".ds-ui{font-family:\"PingFang SC\",\"Microsoft YaHei\",system-ui,sans-serif;color:#222222;line-height:1.55}.ds-ui:focus-visible,.ds-ui :focus-visible{outline:3px solid #c51436;outline-offset:3px}.ds-button{display:inline-flex;align-items:center;gap:8px;min-height:41px;padding:9px 20px;border:0;border-radius:30px;font-weight:600;font-size:.94rem;cursor:pointer}.ds-button:disabled{opacity:.56;cursor:default}.ds-button{background:#f5f5f5}.ds-button:enabled:is(:hover,:active){background:#f0f0f0;color:#dc1741}"
+    },
+    {
+      "name": "搜索框",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "按店名搜索",
+      "html": "<div class=\"ds-ui ds-search\"><input type=\"search\" aria-label=\"搜索店铺\" placeholder=\"搜索店铺\"><button aria-label=\"搜索\"><svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m17 17 5 5\"/></svg></button></div>",
+      "css": ".ds-ui{font-family:\"PingFang SC\",\"Microsoft YaHei\",system-ui,sans-serif;color:#222222;line-height:1.55}.ds-ui:focus-visible,.ds-ui :focus-visible{outline:3px solid #c51436;outline-offset:3px}.ds-search{display:flex;max-width:520px;background:#f5f5f5;border-radius:28px}.ds-search:focus-within{box-shadow:0 0 0 2px #ff3154}.ds-search input,.ds-search button{border:0;background:transparent;font:inherit;color:inherit}.ds-search input{min-width:0;flex:1;padding:9px 0 9px 21px;outline:none}.ds-search input::placeholder{color:#696969}.ds-search button{display:flex;align-items:center;padding-inline:18px;border-radius:25px;cursor:pointer}.ds-search button:is(:hover,:active){color:#dc1741}"
+    },
+    {
+      "name": "导航",
+      "kind": "nav",
+      "refersTo": "tabs",
+      "description": "桌面侧栏",
+      "html": "<nav class=\"ds-ui ds-tabs\"><a href=\"#/\" aria-current=\"page\">发现</a><a href=\"#/following\">关注</a><a href=\"#/write\">发布笔记</a><a href=\"#/shops\">找店</a></nav>",
+      "css": ".ds-ui{font-family:\"PingFang SC\",\"Microsoft YaHei\",system-ui,sans-serif;color:#222222;line-height:1.55}.ds-ui:focus-visible,.ds-ui :focus-visible{outline:3px solid #c51436;outline-offset:3px}.ds-tabs{display:grid;gap:9px;max-width:208px}.ds-tabs a{font-size:1.06rem;font-weight:500;padding-inline:20px;text-decoration:none;color:inherit;line-height:50px;border-radius:30px}.ds-tabs [aria-current],.ds-tabs a:hover{background:#f5f5f5}.ds-tabs [aria-current]{font-weight:650}"
+    },
+    {
+      "name": "分类",
+      "kind": "chip",
+      "refersTo": "filter",
+      "description": "店铺类型筛选",
+      "html": "<a class=\"ds-ui ds-filter\" href=\"#\" aria-current=\"page\">全部</a>",
+      "css": ".ds-ui{font-family:\"PingFang SC\",\"Microsoft YaHei\",system-ui,sans-serif;color:#222222;line-height:1.55}.ds-ui:focus-visible,.ds-ui :focus-visible{outline:3px solid #c51436;outline-offset:3px}.ds-filter{display:inline-block;text-decoration:none;font-size:1rem;line-height:40px;border-radius:24px;padding:0 16px}.ds-filter[aria-current]{color:#161616;background:#f5f5f5;font-weight:650}.ds-filter:is(:hover,:active){background:#f0f0f0;color:#dc1741}"
+    },
+    {
+      "name": "笔记",
+      "kind": "card",
+      "refersTo": "note",
+      "description": "缺图时保留标题和封面位置",
+      "html": "<a class=\"ds-ui ds-note\" href=\"#\"><span class=\"ds-cover\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M2 2l20 20M8 3h11q2 0 2 2v11M3 4v15q0 2 2 2h15M9 21l5-5\"/></svg>暂无图片</span><h3>杭州周末好去处</h3></a>",
+      "css": ".ds-ui{font-family:\"PingFang SC\",\"Microsoft YaHei\",system-ui,sans-serif;color:#222222;line-height:1.55}.ds-ui:focus-visible,.ds-ui :focus-visible{outline:3px solid #c51436;outline-offset:3px}.ds-note{display:block;max-width:240px;text-decoration:none;border-radius:14px}.ds-cover{display:flex;align-items:center;justify-content:center;gap:8px;aspect-ratio:4/5;border-radius:14px;background:#f5f5f5;color:#696969;font-size:.9rem}.ds-note h3{margin:10px 6px 1px;font-size:.95rem;font-weight:600;line-height:1.5}.ds-note:is(:hover,:active){color:#dc1741}"
+    }
+  ],
+  "narrative": {
+    "northStar": "探店相册",
+    "overview": "先让照片吸引目光，再用短标题、作者和点赞数补充线索。白底给不同光线和色调的照片留出空间。\n\n顶部保留笑脸气泡和搜索框。桌面端从左侧进入发现、关注、发布笔记和找店，手机端从底部导航进入。",
+    "keyCharacteristics": [
+      "发现页只展示探店笔记，店铺分类和店铺列表放在找店页。",
+      "标题放在图下，图上仅保留张数和图片来源标记。"
+    ],
+    "rules": [],
+    "dos": [
+      "Do 在指定的种子笔记缺图时，将「示意图」标在替代封面右下角。",
+      "Do 按接口返回的数据展示店铺评分、人均价格和区域。"
+    ],
+    "donts": [
+      "Don't 用示意图替代加载失败的用户照片或店铺照片，应显示「暂无图片」。",
+      "Don't 给每篇笔记加外框或投影，保留照片之间的白色间隙。"
+    ]
+  }
+}

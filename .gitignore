@@ -35,3 +35,9 @@ build/
 # Local lab credentials and seed data
 /.env
 /hmdp.sql
+
+# Vue and local photo uploads
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env*.local
+/uploads/
